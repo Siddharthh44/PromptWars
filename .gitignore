@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js / build outputs
+.next/
+out/
+build/
+dist/
+coverage/
+
+# Environment variables (keep .env.example)
+.env
+.env*.local
+.env.production
+
+# Vercel
+.vercel/
+
+# Logs and OS files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
+
+# Local agent settings (may contain tokens)
+.claude/
